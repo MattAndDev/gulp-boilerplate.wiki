@@ -1,5 +1,3 @@
-# Gulp boilerplate
-
 [Gulp](http://gulpjs.com/) boilerplate & build system.
 
 Includes the following tools, tasks, and workflows:
