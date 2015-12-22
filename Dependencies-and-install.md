@@ -1,5 +1,3 @@
-# Dependencies / Install
-
 ## NVM + Node
 
 Install [node version manager (nvm)](https://github.com/creationix/nvm) via cURL.
